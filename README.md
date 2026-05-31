@@ -22,13 +22,6 @@ The network was designed as part of a Computer Networks course project.
 
 ---
 
-## Authors
-
-* **Aditi Roy Adri** (23101314)
-* **Shiva Prasad Sarkar** (23101302)
-
----
-
 ## Network Architecture
 
 ### Base Network
@@ -235,6 +228,13 @@ This project demonstrates practical implementation of:
 
 * Cisco Packet Tracer
 * Cisco IOS CLI
+
+---
+
+## Authors
+
+* **Shiva Prasad Sarkar** (23101302)
+* **Aditi Roy Adri** (23101314)
 
 ---
 
